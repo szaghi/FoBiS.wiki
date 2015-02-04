@@ -1,3 +1,7 @@
+### Version v1.2.5
+
+Add support for building projects relying on previously pre-compiled modules (`.mod`). Fully backward compatible.
+
 ### Version v1.2.4
 
 Integrate with [PreForM.py](https://github.com/szaghi/PreForM) pre-processor. Fully backward compatible.
