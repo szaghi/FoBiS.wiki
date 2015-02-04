@@ -8,6 +8,7 @@
 ##### Contributors
 * Tomas Bylund, aka _Tobychev_ <https://github.com/Tobychev>
 * Jacob Williams, aka _jacobwilliams_ <https://github.com/jacobwilliams>
+* _hct0r_ <https://github.com/hct0r>
 * …
 * be the next! More details can be found in [[CONTRIBUTING]].
 

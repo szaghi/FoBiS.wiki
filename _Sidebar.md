@@ -13,5 +13,4 @@
 
 * [[A Taste of FoBiS.py|Taste]]
 * [[Getting-Started]]
-
 * [[FAQ]]

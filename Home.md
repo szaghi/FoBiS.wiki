@@ -10,6 +10,6 @@ A Fortran Building System for poor men, it is a KISS tool for automatic building
 
 #### Main Topics
 
-|   Download   |   Compile   |   Usage   |
-|--------------|-------------|-----------|
-| [[Download]] | [[Install]] | [[Usage]] |
+|   Install   |   Usage   |
+|-------------|-----------|
+| [[Install]] | [[Usage]] |

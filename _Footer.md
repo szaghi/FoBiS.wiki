@@ -1,3 +1,3 @@
 [[Home]] *|* [[About]] *|*
-[[Download]] *|* [[Install]] *|*
+[[Install]] *|*
 [[Usage]] *|* Copyright &copy; 2015 szaghi
