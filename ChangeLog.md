@@ -1,3 +1,7 @@
+### Version v1.2.6
+
+Code completely refactored: add pybuilder script in preparation to publish on PyPi. Fully backward compatible. Installation instructions changed!
+
 ### Version v1.2.5
 
 Add support for building projects relying on previously pre-compiled modules (`.mod`). Fully backward compatible.
