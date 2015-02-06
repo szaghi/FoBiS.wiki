@@ -7,6 +7,9 @@
 **[[Install]]**
 
 * [[Requirements]]
+* [[Install]]
+  + [[Manual Installation]]
+  + [[PyPI Installation, the Python Package Index]]
 * [[ChangeLog]]
 
 **[[Usage]]**
