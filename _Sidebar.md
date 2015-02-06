@@ -14,6 +14,8 @@
 
 **[[Usage]]**
 
-* [[A Taste of FoBiS.py|Taste]]
 * [[Getting-Started]]
+* [[A Taste of FoBiS.py|Taste]]
+* [[fobos: the FoBiS.py makefile|fobos]]
+* [[FoBiS.py in action|Projects-Using-FoBiS]]
 * [[FAQ]]
