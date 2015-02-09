@@ -1,3 +1,10 @@
+### Version v1.2.8
+
+Stable release. Fully backward compatible.
+
++ add case insensitive switch for fobos file: `FoBiS.py --fobos_case_insensitive` makes fobos contents case insensitive, default: false, case sensitive;
++ add support for Python 3.4.x versions.
+
 ### Version v1.2.7
 
 Add external library support. Fully backward compatible. Now the following external pre-compiled libraries linking methods are supported:
