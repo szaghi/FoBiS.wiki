@@ -12,13 +12,13 @@ FoBiS.py build -libs /strange_path_to/foo.a
 ### Relative linking of libraries extending linker search paths
 The linking of external libraries extending the linker search paths is simply accomplished by
 ```bash
-FoBiS.py build -ext_libs foo -lib_dir /strange_path_to/my_libraries/
+FoBiS.py build -ext_libs foo --lib_dir /strange_path_to/my_libraries/
 ```
 
 ### Note on the linking libraries that include Fortran modules
 When the external libraries contain one or more Fortran modules the module files `.mod` must be passed to the compiler during the compile phase. To this aim the directories where the module files are contained must be added to the included directories list by
 ```bash
-FoBiS.py build -inlcude  /stange_path_to/my_libraries/mod/
+FoBiS.py build --inlcude  /stange_path_to/my_libraries/mod/
 ```
 
 ### Note on the fobos options and examples

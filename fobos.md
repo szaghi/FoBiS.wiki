@@ -13,7 +13,7 @@ Using this feature it is simple to perform context-specific buildings accordingl
 
 In the following the two kind of fobos files are described. Note that the fobos file can be used also to define _rules_ for performing minor-tasks, see the [rules](#fobos-rules) section.
 
-### <a name="single-mode-fobos"></a>single-building-mode fobos file
+### single-building-mode fobos file
 This kind of fobos file _should_ have only one building mode defined by the section _[default]_, e.g.
 ```ini
 [default]
@@ -47,7 +47,7 @@ Error: fobos file has not "modes" section neither "default" one
 ```
 The fobos files of the provided [examples](#examples) show rules usage.
 
-### <a name="many-mode-fobos"></a>many-building-modes fobos file
+### many-building-modes fobos file
 This kind of fobos file can have many different building modes, as a consequence it is necessary a mechanism (a switch) to select one mode (in the following indicated as mode) respect to the others. Such a switch mechanism is defined by a particular section defined into the fobos file, namely the section _modes_, that has only one option named again _modes_, which lists the available modes defined into the fobos file, e.g.
 ```ini
 [modes]
@@ -107,9 +107,8 @@ The fobos file defines the following modes:
   - "realese-gnu" Compile with GNU gfortran in realese mode
   - "dbg-intel" Compile with Intel Fortran in debug mode
 ```
-The fobos files of the provided [examples](#examples) show rules usage.
 
-### <a name="fobos-rules"></a>Rules: using fobos file for performing minor (repetitive) tasks
+### Rules: using fobos file for performing minor (repetitive) tasks
 Among the others, one useful feature of GNU Make is the ability to perform heterogeneous tasks other than the code building. In general, a _makefile_ can contain generic _rules_ designed to perform any kind of tasks (not only to compile and link codes), e.g. it is often useful to define rule for creating documentation or to generate an archive containing the whole project, just to cite the two most common minor-tasks performed. The fobos file has a similar feature.
 
 For both single and many building-modes fobos file, it is possible to define as many _rules_ as you want by means of a special set of fobos sections. The name of such a section _must_ start with the prefix _rule-_ and can have many defined options named with the starting prefix _rule_ containing the commands that must be executed. For example
@@ -172,8 +171,7 @@ Error: the rule "makedocs" is not defined into the fobos file. Defined rules are
 ```
 The fobos files of the provided [examples](#examples) show rules usage.
 
-Go to [Top](#top) or [Toc](#toc)
-## <a name="makefile"></a>fobos: Generating a GNU Makefile for building the project
+## fobos: Generating a GNU Makefile for building the project
 If you absolutely need to work with GNU Make, FoBiS.py can still help you. It is possible to generate a valid GNU makefile in a fully automatic way by means of the _-m_ or _-makefile_ switch of the build execution:
 ```bash
 FoBiS.py build -m my-makefile
@@ -197,8 +195,7 @@ FoBiS.py rule -ex genmakefile
 ```
 the file _makefile_ will contain the GNU Make instructions for building the project exactly as _fobos_ does.
 
-Go to [Top](#top) or [Toc](#toc)
-## <a name="examples"></a>Examples
+## Examples
 Into the directory _examples_ there are some KISS examples, just read their provided _REAMDE.md_. Here is reported only the fobos file of the "cumbersome_dependency_program" example where the main features of fobos file are shown.
 
 #### Example of features-rich fobos file
@@ -211,10 +208,17 @@ help      = Mode "gnu" use GNU gfortran for building the project within PreForM.
 compiler  = Gnu
 mpi       = False
 cflags    = -c
+lflags    =
+preproc   = -DPROFILING
 mod_dir   = ./mod/
 obj_dir   = ./obj/
+lib_dir   = ./lib/
+include   = ./include/
+exclude   = ./src/nested/old.f90
 build_dir = ./build/
 src       = ./src/
+libs      = lib/bar.so lib/boo.a
+ext_libs  = foo sao
 colors    = True
 quiet     = False
 jobs      = 1
@@ -223,6 +227,8 @@ target    = cumbersome.f90
 output    = Cumbersome
 log       = True
 preform   = True
+pfm_dir   = ./pfm/
+pfm_ext   = .pfm .F90 .F95 .F03 .F08
 
 [custom]
 help      = Mode "custom" use g95 for building the project
@@ -231,17 +237,28 @@ fc        = g95
 modsw     = -fmod=
 mpi       = False
 cflags    = -c
+lflags    =
+preproc   = -DPROFILING
 mod_dir   = ./mod/
 obj_dir   = ./obj/
+lib_dir   = ./lib/
+include   = ./include/
+exclude   = ./src/nested/old.f90
 build_dir = ./build/
 src       = ./src/
+libs      = lib/bar.so lib/boo.a
+ext_libs  = foo sao
 colors    = True
 quiet     = False
 jobs      = 1
 inc       = .h .H
 target    = cumbersome.f90
 output    = Cumbersome
+mklib     = static
 log       = True
+preform   = True
+pfm_dir   = ./pfm/
+pfm_ext   = .pfm .F90 .F95 .F03 .F08
 
 [rule-makedoc]
 help  = Rule for building the documentation
@@ -252,28 +269,3 @@ rule  = echo "I am making the doc... nope, this is a joke!"
 help = Rule for creating a projet tar archive
 rule = tar cf cum_example.tar *
 ```
-
-Go to [Top](#top) or [Toc](#toc)
-## <a name="tips"></a>Tips for non pythonic users
-In the examples above FoBiS.py is supposed to have the executable permissions, thus it is used without an explicit invocation of the Python interpreter. In general, if FoBiS.py is not set to have executable permissions, it must be executed as:
-
-```bash
-python FoBiS.py ...
-```
-Go to [Top](#top) or [Toc](#toc)
-## <a name="versions"></a>Version History
-In the following the changelog of most important releases is reported.
-### v1.2.4
-##### Download [ZIP](https://github.com/szaghi/FoBiS/archive/v1.2.4.zip) ball or [TAR](https://github.com/szaghi/FoBiS/archive/v1.2.4.tar.gz) one
-Integrate with [PreForM.py](https://github.com/szaghi/PreForM) pre-processor. Fully backward compatible.
-### v1.1.4
-##### Download [ZIP](https://github.com/szaghi/FoBiS/archive/v1.1.4.zip) ball or [TAR](https://github.com/szaghi/FoBiS/archive/v1.1.4.tar.gz) one
-Add support for both Python 2.7+ and Python 3.x. Fully backward compatible.
-### v1.1.3
-##### Download [ZIP](https://github.com/szaghi/FoBiS/archive/v1.1.3.zip) ball or [TAR](https://github.com/szaghi/FoBiS/archive/v1.1.3.tar.gz) one
-Implement GNU Make makefile generation. Fully backward compatible.
-### v1.0.3
-##### Download [ZIP](https://github.com/szaghi/FoBiS/archive/v1.0.3.zip) ball or [TAR](https://github.com/szaghi/FoBiS/archive/v1.0.3.tar.gz) one
-First stable release.
-
-Go to [Top](#top) or [Toc](#toc)
