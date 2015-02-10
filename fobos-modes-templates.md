@@ -73,7 +73,7 @@ cflags = -c -O2
 build_dir = ./build/
 …
 ```
-Now there are less repetitions, thus the it is less errors-prone.
+Now there are less repetitions, thus mantaining the file is less errors-prone.
 
 Note that for defining a mode template just add a new **section** named with the prefix `template-`. To add a template to one mode just add the `template` **option** (which value it the template name) to that mode: now all the options of the template are *flushed* to the mode.
 
