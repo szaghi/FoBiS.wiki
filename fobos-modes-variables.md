@@ -79,7 +79,7 @@ build_dir = ./build/
 …
 target = lib2.f90
 ```
-Now there are less repetitions, thus the it is less errors-prone.
+Now there are less repetitions, thus mantaining the files is less errors-prone.
 
 The definition of fobos variables can happen elsewhere inside the fobos file: a variable is defined simply by the symbol `$` prefixing its name. When use at the right-hand-side as an option value its value is replaced by its definition. It is worth noting that recursion is not allowed in the definition of a variable, but more than one variable can be used defining and option. Moreover, it is worthy to note that variables must be defined inside a section (or more than one), but the section name has no relevance: in previous example the `[common-variables]` is not actually a building mode rather a container that can be used for sharing options that are common into different building modes, thus the name of the section(s) containing the variables is(are) irrelevant.
 
