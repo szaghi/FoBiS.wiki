@@ -1,3 +1,10 @@
+### Version v1.2.9
+
+Stable release. Fully backward compatible.
+
++ Bug fix: the building of a library link only the target compiled object; now it is fixed linking all the compiled objects built as a dependency or as non-module procedures files; obviously, eventual programs compiled are purged out and not included into the library; consequently it is a best practice to clean the project before building a library;
++ Add cflags heritage: it is now possible to save the cflags for checking if the future (re-)buildings use different flags and, in case, force (re-)compiling all.
+
 ### Version v1.2.8
 
 Stable release. Fully backward compatible.

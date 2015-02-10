@@ -2,6 +2,7 @@ Here the main features are listed whereas for a complete list read all the docum
 
 * [X] Automatic parsing of files for dependency-hierarchy creation in case of _use_ and _include_ statements;
 * [X] automatic building of all _programs_ found into the root directory parsed or only a specific selected target;
+* [X] automatic (re-)building when compiling flags change;
 * [X] avoid unnecessary re-compilation (algorithm based on file-timestamp value);
 * [X] simple command line interface;
 * [X] friendly support for external libraries linking:
