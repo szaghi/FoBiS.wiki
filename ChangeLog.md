@@ -1,3 +1,16 @@
+### Version v1.3.1
+
+Stable release. Fully backward compatible.
+
++ minor bugs corrections;
+
+### Version v1.3.0
+
+Stable release. Fully backward compatible.
+
++ minor bugs corrections;
++ correct PyPi install dependencies.
+
 ### Version v1.2.9
 
 Stable release. Fully backward compatible.
