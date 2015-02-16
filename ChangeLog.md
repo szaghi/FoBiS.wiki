@@ -1,3 +1,12 @@
+### Version v1.3.2
+
+Stable release. Fully backward compatible.
+
++ sanitize builder and cleaner directories and files;
++ fix bugs into cleaner;
++ add test for cleaning;
++ add test for build bad sources;
+
 ### Version v1.3.1
 
 Stable release. Fully backward compatible.

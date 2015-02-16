@@ -64,7 +64,7 @@ Clean project tree is simple as the build phase
 ```bash
 FoBiS.py clean
 ```
-The above command will simply remove the `obj` and `mod` directories. If in the build phase other paths have been used, they must be repeated for a correct clean, for example
+The above command will simply remove the all the compiled objects, namely `*.o` and `*.mod`, contained into `obj` and `mod` directories. If in the build phase other paths have been used, they must be repeated for a correct clean, for example
 ```bash
 FoBiS.py clean -dobj my-objs -dmod my-mods -dbld my-build
 ```
