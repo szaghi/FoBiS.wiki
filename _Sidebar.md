@@ -18,6 +18,7 @@
   + [[A Taste of FoBiS.py|Taste]]
     - [[Select the compiler]]
     - [[Autorebuild-when-compiling-flags-change]]
+    - [[Autorebuild-when-external-linked-libraries-change.md]]
     - [[Build a specific target|Target]]
     - [[Build a specific target with user-defined flags|Custom-cflags]]
     - [[Exclude sources from building|Exclude-sources]]

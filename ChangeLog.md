@@ -1,3 +1,15 @@
+### Version v1.4.0
+
+Stable release. Fully backward compatible.
+
++ add volatile external libraries with md5sum check triggering re-building;
+
+### Version v1.3.3
+
+Stable release. Fully backward compatible.
+
++ add cflags heritage to the cleaner;
+
 ### Version v1.3.2
 
 Stable release. Fully backward compatible.
