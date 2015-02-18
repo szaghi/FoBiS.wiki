@@ -1,3 +1,9 @@
+### Version v1.5.0
+
+Stable release. Fully backward compatible.
+
++ add interdependency fobos projects via `dependon` option.
+
 ### Version v1.4.3
 
 Stable release. Fully backward compatible.

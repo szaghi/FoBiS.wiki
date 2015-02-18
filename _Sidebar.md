@@ -27,6 +27,7 @@
     - Uncommon usage
       * [[Autorebuild-when-compiling-flags-change]]
       * [[Autorebuild-when-external-linked-libraries-change]]
+      * [[Autorebuild-with-interdependent-projects]]
       * [[Pre-processing with PreForM.py|PreForM]]
   + [[fobos: the FoBiS.py makefile|fobos]]
     - [[fobos-single-building-mode]]

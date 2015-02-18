@@ -25,7 +25,7 @@ or putting this into your *fobos* file
  cflags_heritage = True
 ...
 ```
-Now FoBiS.py tracks the heritage of compiling flags. The tracking is accomplished by saving the compiling flags into the `.cflags.heritage` hidden file. Anytime the compiling flags your are using differ from the ones contained into this file, FoBiS.py will force recompiling all. Obviously, the compiling flags heritage file is update for any buildings (when the heritage is enabled).
+Now FoBiS.py tracks the heritage of compiling flags. The tracking is accomplished by saving the compiling flags into the `.cflags.heritage` hidden file (into the build directory). Anytime the compiling flags your are using differ from the ones contained into this file, FoBiS.py will force recompiling all. Obviously, the compiling flags heritage file is update for any buildings (when the heritage is enabled).
 
 After the first building our tree look like
 ```bash
