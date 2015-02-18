@@ -44,8 +44,9 @@ usage: FoBiS.py build [-h] [-compiler {gnu,intel,g95,custom}] [-fc FC]
                       [-dmod MOD_DIR] [-dlib LIB_DIR [LIB_DIR ...]]
                       [-i INCLUDE [INCLUDE ...]] [-t TARGET] [-o OUTPUT]
                       [-e EXCLUDE [EXCLUDE ...]] [-inc INC [INC ...]]
-                      [-libs LIBS [LIBS ...]]
-                      [-ext_libs EXT_LIBS [EXT_LIBS ...]] [-f FOBOS] [-fci]
+                      [-libs LIBS [LIBS ...]] [-vlibs VLIBS [VLIBS ...]]
+                      [-ext_libs EXT_LIBS [EXT_LIBS ...]]
+                      [-ext_vlibs EXT_VLIBS [EXT_VLIBS ...]] [-f FOBOS] [-fci]
                       [-mode MODE] [-lmodes] [-pfm] [-dpfm PFM_DIR]
                       [-epfm PFM_EXT [PFM_EXT ...]] [-colors] [-l] [-q]
                       [-j JOBS] [-m MAKEFILE_name]
@@ -101,11 +102,19 @@ files:
   -inc INC [INC ...]    List of custom-defined file extensions for include
                         files
   -libs LIBS [LIBS ...]
-                        List of external libraries use that are dnot into the
+                        List of external libraries used that are not into the
                         path: specify with full paths [default: None]
+  -vlibs VLIBS [VLIBS ...]
+                        List of external libraries used that are not into the
+                        path and that are volatile (can change thus triggering
+                        re-building): specify with full paths [default: None]
   -ext_libs EXT_LIBS [EXT_LIBS ...]
                         List of external libraries used that are into compiler
                         path [default: None]
+  -ext_vlibs EXT_VLIBS [EXT_VLIBS ...]
+                        List of external libraries used that are into compiler
+                        path and that are volatile (can change thus triggering
+                        re-building) [default: None]
 
 fobos:
   -f FOBOS, --fobos FOBOS

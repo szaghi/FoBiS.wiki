@@ -1,3 +1,9 @@
+### Version v1.4.3
+
+Stable release. Fully backward compatible.
+
++ add volatile external libraries with md5sum check triggering re-building also for library linked by means of -L -l switches;
+
 ### Version v1.4.2
 
 Stable release. Fully backward compatible.

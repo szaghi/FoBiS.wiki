@@ -8,4 +8,20 @@ FoBiS.py build -vlibs my_oscillating_library.a -cflags ...
 ```
 The first time FoBiS.py saves into the building directory a file containing the hash of the just used library, namely `.my_oscillating_library.a.md5`. In the following buildings the re-compilation is automatically triggered if the  `my_oscillating_library.a` changes because the old hash and the actual one differ. Obviously, the hash contains always the hash of the last library linked.
 
-There is a specific example into the examples directory.
+It is worth noting that the same volatile specification can be attributed also to the external library linked via the `-L` and `-l` switches. In this case the invocation is something similar to
+```bash
+FoBiS.py build -ext_vlibs my_oscillating_library --lib_dir my_library_path -cflags ...
+```
+Note that in this case the library name does not contain the extension and also that the actual name of the library contained into `my_library_path` must have the prefix `lib`, it being `libmy_oscillating_library.[a|so]`.
+
+It is worth noting that this auto-re-building mechanism is available also into the fobos file definition as all other command line options
+```ini
+[default]
+cflags    = ...
+vlibs     =  ./path_to/my_first_oscillating_library.a
+lib_dir   = ./path_where_is_my_second_lib
+ext_vlibs =  my_second_oscillating_library
+...
+```
+
+There are some specific examples into the examples directory.
