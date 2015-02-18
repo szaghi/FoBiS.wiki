@@ -1,3 +1,9 @@
+### Version v1.4.2
+
+Stable release. Fully backward compatible.
+
++ correct a bug on utils.syswork function when used with Python 3.x version;
+
 ### Version v1.4.0
 
 Stable release. Fully backward compatible.
