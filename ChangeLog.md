@@ -1,3 +1,11 @@
+### Version v1.5.1
+
+Stable release. Fully backward compatible.
+
++ make `dependon` option a list accepting any number of dependencies.
++ fix bugs on intrinsic modules usage;
++ modify missing dependencies handling: only print a warning, but the building tries to go on...
+
 ### Version v1.5.0
 
 Stable release. Fully backward compatible.
