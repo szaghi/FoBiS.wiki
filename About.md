@@ -9,7 +9,8 @@
 * Tomas Bylund, aka _Tobychev_ <https://github.com/Tobychev>
 * Jacob Williams, aka _jacobwilliams_ <https://github.com/jacobwilliams>
 * _hct0r_ <https://github.com/hct0r>
-* …
+* Izaak Beekman, aka _zbeekman_ <https://github.com/zbeekman>
+* ...
 * be the next! More details can be found in [[CONTRIBUTING]].
 
 The author would like to thank all the users having indirectly contributed to the library development.

@@ -1,3 +1,11 @@
+### Version v1.5.2
+
+Stable release. Fully backward compatible.
+
++ add verbose mode: more verbose than `quiet=False` selection;
++ when `dependon` is used the `build_dir` and `mod_dir` of each dependency is automatically added to the main project, thus the user is not longer constricted to explicitly set them;
++ add Izaak as contributor (sorry for delay...);
+
 ### Version v1.5.1
 
 Stable release. Fully backward compatible.
