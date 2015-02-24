@@ -24,9 +24,25 @@ In this way the building of the main program automatically handles the eventual 
 [main-program]
 cflags = ...
 ext_lib = foo bar
-dir_lib = ./path_to_lib_foo  ./path_to_lib_bar
 dependon = ./relative_path_to_lib_foo/fobos:my_foo_mode ./relative_path_to_lib_bar/fobos:my_bar_mode
 ...
+```
+#### A note on the paths
+It is worth noting that when `dependon` option is used some auxiliary paths are added to the main project. In particular the libraries search path and the include files search one are augmented by means of the dependencies build path and the dependencies modules ones, respectively. In the example above, due to the `dependon` option the auxiliary paths are added as follows
+
+```python
+dir_lib += ./path_to_lib_foo/foo_build/ ./path_to_lib_bar/bar_build/
+dir_lib += ./path_to_lib_foo/foo_build/foo_mods/ ./path_to_lib_bar/bar_build/bar_mods/
+```
+where it has been assumed that the fobos of `foo` set
+```ini
+build_dir = foo_build
+mod_dir = foo_mods
+```
+and the fobos of `bar` set
+```ini
+build_dir = bar_build
+mod_dir = bar_mods
 ```
 
 Note that there is an example into the examples directory.
