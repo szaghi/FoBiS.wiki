@@ -1,3 +1,9 @@
+### Version v1.5.3
+
+Stable release. Fully backward compatible.
+
++ modify `dependon` option: now it is no longer necessary to define `libs =...` or `ext_libs =...` that are automatically set by the `dependon` value;
+
 ### Version v1.5.2
 
 Stable release. Fully backward compatible.
