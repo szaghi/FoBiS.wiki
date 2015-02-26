@@ -1,3 +1,9 @@
+### Version v1.5.4
+
+Stable release. Fully backward compatible.
+
++ add `-ford` intrinsic rule;
+
 ### Version v1.5.3
 
 Stable release. Fully backward compatible.
