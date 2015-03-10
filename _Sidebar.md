@@ -35,6 +35,7 @@
     - [[fobos-modes-templates]]
     - [[fobos-modes-variables]]
     - [[fobos-rules]]
+    - [[fobos-intrinsic-rules]]
     - [[fobos-examples]]
     - [[Generating-GNU-makefile]]
   + [[FoBiS.py in action|Projects-Using-FoBiS]]
