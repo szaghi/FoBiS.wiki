@@ -46,3 +46,52 @@ This intrinsic rule is not actually related to the fobos file (it can be execute
 ```bash
 FoBiS.py rule -ford path_to/main_doc_file.md
 ```
+
+#### Gcov analyzer
+
+This intrinsic rule parses (by means of a parser builtin into FoBiS.py) all `.gcov` files found into the root directory where FoBiS.py is executed and produces a pretty markdown file (for each `.gcov` file) containing a curated report of the coverage analysis. Obviously, the `gcov` tool must be executed before running this intrinsic rule. Let us consider an example. The tree of our example looks like
+```bash
+src
+├── cumbersome.f90
+└── nested-1
+    ├── first_dep.f90
+    └── nested-2
+        └── second_dep.inc
+```
+In order to obtain the coverage reports we must follow the steps below
+
+##### Compile with coverage enabling flags
+
+The project must be compiled with the coverage flags:
+```bash
+FoBiS.py build -compiler gnu -coverage --target src/cumbersome.f90 -o cumbersome
+```
+This instruments the code with coverage tools for analysing the sources.
+
+##### Run the instrumented code
+The instrumented code must be run in order to collect coverage data.
+```bash
+./cumbersome
+```
+
+##### Run gcov tool
+Running the `gcov` tool will produce the `.gcov` files
+```bash
+gcov -o obj/ src/cumbersome.f90 src/nested-1/first_dep.f90
+```
+This generates two files into the root directory:
++ `cumbersome.f90.gcov`
++ `first_dep.f90.gcov`
+You can place these files everywhere into the root directory.
+
+##### Run FoBiS.py analyzer
+The produced `.gcov` files are not simple to read, thus a pretty-printed report can be very useful. FoBiS.py has its own analyzer able to generate a pretty-printed report in markdown format.
+```bash
+FoBiS.py rule -gcov_analyzer coverage-reports/
+```
+The `-gcov_analyzer` requires an argument that is the directory (relative to root) where to put the generated reports. In the example they are:
+
++ `coverage-reports/cumbersome.f90.gcov-report.md`
++ `coverage-reports/first_dep.f90.gcov-report.md`
+
+An example of a FoBiS.py report can be seen [here](https://github.com/szaghi/BeFoR64/wiki/Lib_Base64.f90.gcov-report)

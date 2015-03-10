@@ -1,3 +1,38 @@
+### Version v1.5.9
+
+Stable release. Fully backward compatible.
+
++ fix bug on decode byte strings;
+
+### Version v1.5.8
+
+Stable release. Fully backward compatible.
+
++ fix bug on cflags_heritage when build_dir is not present;
++ fix bug on cflags_heritage when coverage option is used;
++ add `-gcov_analyzer` intrinsic rule;
+
+### Version v1.5.7
+
+Stable release. Fully backward compatible.
+
++ fix bug on setup.py;
+
+### Version v1.5.6
+
+Stable release. Fully backward compatible.
+
++ improve coverage analysis support;
+
+### Version v1.5.5
+
+Stable release. Fully backward compatible.
+
++ add `-graph` build option;
++ add `-coverage` build option;
++ fix bug on compile-include-command construction (missing white space);
++ add unittest for testing the exclusion of non default extensions, e.g. `.f90~`;
+
 ### Version v1.5.4
 
 Stable release. Fully backward compatible.

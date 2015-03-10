@@ -39,17 +39,20 @@ This will echo
 ```bash
 usage: FoBiS.py build [-h] [-compiler {gnu,intel,g95,custom}] [-fc FC]
                       [-cflags CFLAGS] [-lflags LFLAGS] [-p PREPROC]
-                      [-modsw MODSW] [-mpi] [-mklib {static,shared}] [-ch]
-                      [-s SRC] [-dbld BUILD_DIR] [-dobj OBJ_DIR]
-                      [-dmod MOD_DIR] [-dlib LIB_DIR [LIB_DIR ...]]
-                      [-i INCLUDE [INCLUDE ...]] [-t TARGET] [-o OUTPUT]
-                      [-e EXCLUDE [EXCLUDE ...]] [-inc INC [INC ...]]
+                      [-coverage] [-profile] [-modsw MODSW] [-mpi]
+                      [-mklib {static,shared}] [-ch] [-s SRC]
+                      [-dbld BUILD_DIR] [-dobj OBJ_DIR] [-dmod MOD_DIR]
+                      [-dlib LIB_DIR [LIB_DIR ...]] [-i INCLUDE [INCLUDE ...]]
+                      [-t TARGET] [-o OUTPUT] [-e EXCLUDE [EXCLUDE ...]]
                       [-libs LIBS [LIBS ...]] [-vlibs VLIBS [VLIBS ...]]
                       [-ext_libs EXT_LIBS [EXT_LIBS ...]]
-                      [-ext_vlibs EXT_VLIBS [EXT_VLIBS ...]] [-f FOBOS] [-fci]
-                      [-mode MODE] [-lmodes] [-pfm] [-dpfm PFM_DIR]
-                      [-epfm PFM_EXT [PFM_EXT ...]] [-colors] [-l] [-q]
-                      [-j JOBS] [-m MAKEFILE_name]
+                      [-ext_vlibs EXT_VLIBS [EXT_VLIBS ...]]
+                      [-dependon DEPENDON [DEPENDON ...]] [-inc INC [INC ...]]
+                      [-extensions EXTENSIONS [EXTENSIONS ...]] [-f FOBOS]
+                      [-fci] [-mode MODE] [-lmodes] [-pfm] [-dpfm PFM_DIR]
+                      [-epfm PFM_EXT [PFM_EXT ...]] [-force_compile] [-colors]
+                      [-l] [-graph] [-q] [-verbose] [-j JOBS]
+                      [-m MAKEFILE_name]
 
 optional arguments:
   -h, --help            show this help message and exit
@@ -64,6 +67,10 @@ compiler:
   -lflags LFLAGS        Link flags
   -p PREPROC, --preproc PREPROC
                         Preprocessor flags
+  -coverage             Instrument the built code with coverage analysis tools
+                        [default False]
+  -profile              Instrument the built code with profiling analysis
+                        tools [default False]
   -modsw MODSW          Specify the switch for setting the module searching
                         path, necessary for custom compiler specification
                         (-compiler Custom)
@@ -99,8 +106,6 @@ files:
                         switch [default: basename of target]
   -e EXCLUDE [EXCLUDE ...], --exclude EXCLUDE [EXCLUDE ...]
                         Exclude a list of files from the building process
-  -inc INC [INC ...]    List of custom-defined file extensions for include
-                        files
   -libs LIBS [LIBS ...]
                         List of external libraries used that are not into the
                         path: specify with full paths [default: None]
@@ -115,6 +120,17 @@ files:
                         List of external libraries used that are into compiler
                         path and that are volatile (can change thus triggering
                         re-building) [default: None]
+  -dependon DEPENDON [DEPENDON ...]
+                        List of interdependent external fobos file (and mode)
+                        for interdependent building [default: None]
+  -inc INC [INC ...]    List of extensions for include files [default:
+                        ['.inc', '.INC', '.h', '.H']]
+  -extensions EXTENSIONS [EXTENSIONS ...]
+                        List of extensions of parsed files [default: ['.inc',
+                        '.INC', '.h', '.H', '.f', '.F', '.for', '.FOR',
+                        '.fpp', '.FPP', '.fortran', '.f77', '.F77', '.f90',
+                        '.F90', '.f95', '.F95', '.f03', '.F03', '.f08',
+                        '.F08', '.f2k', '.F2K']]
 
 fobos:
   -f FOBOS, --fobos FOBOS
@@ -138,10 +154,15 @@ PreForM.py:
                         are preprocessed if PreForM.py is used]
 
 fancy:
+  -force_compile        Force to (re-)compile all [default: False]
   -colors               Activate colors in shell prints [default: no colors]
   -l, --log             Activate the creation of a log file [default: no log
                         file]
-  -q, --quiet           Less verbose than default
+  -graph                Generate a dependencies graph by means of graphviz
+                        [default false]
+  -q, --quiet           Less verbose than default [default false]
+  -verbose              Extremely verbose outputs for debugging FoBiS.py
+                        [default false]
   -j JOBS, --jobs JOBS  Specify the number of concurrent jobs used for
                         compiling dependencies [default 1]
   -m MAKEFILE_name, --makefile MAKEFILE_name
@@ -157,10 +178,11 @@ FoBiS.py clean -h
 ```
 This will echo
 ```bash
-usage: FoBiS.py clean [-h] [-only_obj] [-only_target] [-mklib MKLIB]
-                      [-dobj OBJ_DIR] [-dmod MOD_DIR] [-dbld BUILD_DIR]
-                      [-t TARGET] [-o OUTPUT] [-f FOBOS] [-fci] [-mode MODE]
-                      [-lmodes] [-colors]
+usage: FoBiS.py clean [-h] [-only_obj] [-only_target] [-mklib MKLIB] [-ch]
+                      [-coverage] [-dobj OBJ_DIR] [-dmod MOD_DIR]
+                      [-dbld BUILD_DIR] [-t TARGET] [-o OUTPUT]
+                      [-extensions EXTENSIONS [EXTENSIONS ...]] [-f FOBOS]
+                      [-fci] [-mode MODE] [-lmodes] [-colors] [-q] [-verbose]
 
 optional arguments:
   -h, --help            show this help message and exit
@@ -170,6 +192,11 @@ compiler:
   -only_target          Clean only built targets and not also compiled objects
   -mklib MKLIB          Build library instead of program (use with -target
                         switch); usage: -mklib static or -mklib shared
+  -ch, --cflags_heritage
+                        Store cflags as a heritage for the next build: if
+                        cflags change re-compile all
+  -coverage             Clean files used for performing coverage analysis
+                        [default False]
 
 directories:
   -dobj OBJ_DIR, --obj_dir OBJ_DIR
@@ -187,6 +214,12 @@ files:
   -o OUTPUT, --output OUTPUT
                         Specify the output file name is used with -target
                         switch [default: basename of target]
+  -extensions EXTENSIONS [EXTENSIONS ...]
+                        List of extensions of parsed files [default: ['.inc',
+                        '.INC', '.h', '.H', '.f', '.F', '.for', '.FOR',
+                        '.fpp', '.FPP', '.fortran', '.f77', '.F77', '.f90',
+                        '.F90', '.f95', '.F95', '.f03', '.F03', '.f08',
+                        '.F08', '.f2k', '.F2K']]
 
 fobos:
   -f FOBOS, --fobos FOBOS
@@ -199,6 +232,9 @@ fobos:
 
 fancy:
   -colors               Activate colors in shell prints [default: no colors]
+  -q, --quiet           Less verbose than default [default false]
+  -verbose              Extremely verbose outputs for debugging FoBiS.py
+                        [default false]
 ```
 Less options than *build*... but again just remember they exist!
 
@@ -210,20 +246,47 @@ FoBiS.py rule -h
 ```
 This will echo
 ```bash
-usage: FoBiS.py rule [-h] [-f FOBOS] [-fci] [-ex RULE] [-ls] [-q]
+usage: FoBiS.py rule [-h] [-f FOBOS] [-mode MODE] [-fci] [-ex RULE] [-ls]
+                     [-get GET] [-get_output_name] [-ford project-file.md]
+                     [-coverage {gnu,intel}] [-gcov_analyzer GCOV_REPORTS_DIR]
+                     [-q] [-verbose] [-colors]
 
 optional arguments:
   -h, --help            show this help message and exit
+
+fobos file:
   -f FOBOS, --fobos FOBOS
                         Specify a "fobos" file named differently from "fobos"
+  -mode MODE            Select a mode defined into a fobos file
   -fci, --fobos_case_insensitive
                         Assume fobos inputs as case insensitive [defaul:
                         False, case sensitive]
+
+rules:
   -ex RULE, --execute RULE
                         Specify a rule (defined into fobos file) to be
                         executed
   -ls, --list           List the rules defined into a fobos file
-  -q, --quiet           Less verbose than default
+
+intrinsic rules:
+  -get GET              Intrinsic rule for getting options defined into fobos,
+                        e.g. -get build_dir
+  -get_output_name      Intrinsic rule for getting the final output name
+                        accordingly to options defined into fobos
+  -ford project-file.md
+                        Intrinsic rule for building documentation by means of
+                        Ford tool
+  -coverage {gnu,intel}
+                        Intrinsic rule for performing coverage analysis
+  -gcov_analyzer GCOV_REPORTS_DIR
+                        Analyze .gcov coverage files saving a report for each
+                        file found
+
+fancy:
+  -q, --quiet           Less verbose than default [default false]
+  -verbose              Extremely verbose outputs for debugging FoBiS.py
+                        [default false]
+  -colors               Activate colors in shell prints [default: no colors]
 ```
 Very few options, they should be auto-explicative. However, it is worth noting that the *rule* command is the only that strictly requires a *fobos* file where the rules are defined. What is a *fobos* file is explained [[here|fobos]].
 
