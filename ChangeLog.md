@@ -1,3 +1,9 @@
+### Version v1.6.0
+
+Stable release. Fully backward compatible.
+
++ strong improve of `-gcov-analyzer`;
+
 ### Version v1.5.9
 
 Stable release. Fully backward compatible.

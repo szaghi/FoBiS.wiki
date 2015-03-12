@@ -276,12 +276,9 @@ intrinsic rules:
   -ford project-file.md
                         Intrinsic rule for building documentation by means of
                         Ford tool
-  -coverage {gnu,intel}
-                        Intrinsic rule for performing coverage analysis
-  -gcov_analyzer GCOV_REPORTS_DIR
+  -gcov_analyzer GCOV_REPORTS_DIR [REPORT_SUMMARY_FILE_NAME] [GCOV_REPORTS_DIR [REPORT_SUMMARY_FILE_NAME] ...]
                         Analyze .gcov coverage files saving a report for each
                         file found
-
 fancy:
   -q, --quiet           Less verbose than default [default false]
   -verbose              Extremely verbose outputs for debugging FoBiS.py
