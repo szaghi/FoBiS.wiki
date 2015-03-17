@@ -1,3 +1,15 @@
+### Version v1.6.2
+
+Stable release. Fully backward compatible.
+
++ add more clear help message for general CLI;
+
+### Version v1.6.1
+
+Stable release. Fully backward compatible.
+
++ fix bug on makefile: reintroduced makefile saving;
+
 ### Version v1.6.0
 
 Stable release. Fully backward compatible.

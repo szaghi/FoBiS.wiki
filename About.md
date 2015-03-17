@@ -10,6 +10,7 @@
 * Jacob Williams, aka _jacobwilliams_ <https://github.com/jacobwilliams>
 * _hct0r_ <https://github.com/hct0r>
 * Izaak Beekman, aka _zbeekman_ <https://github.com/zbeekman>
+* _zmiimz_ <https://github.com/zmiimz>
 * ...
 * be the next! More details can be found in [[CONTRIBUTING]].
 
