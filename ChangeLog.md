@@ -1,177 +1,305 @@
-### Version v1.6.2
+# Change Log
 
-Stable release. Fully backward compatible.
+## [Unreleased](https://github.com/szaghi/FoBiS/tree/HEAD)
 
-+ add more clear help message for general CLI;
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.6.8...HEAD)
 
-### Version v1.6.1
+**Closed issues:**
 
-Stable release. Fully backward compatible.
+- -coverage flag and optimization [\#60](https://github.com/szaghi/FoBiS/issues/60)
 
-+ fix bug on makefile: reintroduced makefile saving;
+## [v1.6.8](https://github.com/szaghi/FoBiS/tree/v1.6.8) (2015-06-12)
 
-### Version v1.6.0
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.6.6...v1.6.8)
 
-Stable release. Fully backward compatible.
+## [v1.6.6](https://github.com/szaghi/FoBiS/tree/v1.6.6) (2015-06-08)
 
-+ strong improve of `-gcov-analyzer`;
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.6.5...v1.6.6)
 
-### Version v1.5.9
+## [v1.6.5](https://github.com/szaghi/FoBiS/tree/v1.6.5) (2015-06-08)
 
-Stable release. Fully backward compatible.
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.6.4...v1.6.5)
 
-+ fix bug on decode byte strings;
+**Closed issues:**
 
-### Version v1.5.8
+- Catastrophic fail if a file is generated with the name of an output folder [\#58](https://github.com/szaghi/FoBiS/issues/58)
 
-Stable release. Fully backward compatible.
+- Unneeded conditional statement calling parse\_args [\#56](https://github.com/szaghi/FoBiS/issues/56)
 
-+ fix bug on cflags_heritage when build_dir is not present;
-+ fix bug on cflags_heritage when coverage option is used;
-+ add `-gcov_analyzer` intrinsic rule;
+- Correct politically incorrect references to "Fortran poor men"... [\#52](https://github.com/szaghi/FoBiS/issues/52)
 
-### Version v1.5.7
+## [v1.6.4](https://github.com/szaghi/FoBiS/tree/v1.6.4) (2015-06-08)
 
-Stable release. Fully backward compatible.
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.6.3...v1.6.4)
 
-+ fix bug on setup.py;
+**Closed issues:**
 
-### Version v1.5.6
+- os.path.join instead of os.sep? [\#57](https://github.com/szaghi/FoBiS/issues/57)
 
-Stable release. Fully backward compatible.
+- License in source code [\#54](https://github.com/szaghi/FoBiS/issues/54)
 
-+ improve coverage analysis support;
+## [v1.6.3](https://github.com/szaghi/FoBiS/tree/v1.6.3) (2015-06-08)
 
-### Version v1.5.5
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.6.2...v1.6.3)
 
-Stable release. Fully backward compatible.
+**Closed issues:**
 
-+ add `-graph` build option;
-+ add `-coverage` build option;
-+ fix bug on compile-include-command construction (missing white space);
-+ add unittest for testing the exclusion of non default extensions, e.g. `.f90~`;
+- Some command switch to predefine output exe name? [\#51](https://github.com/szaghi/FoBiS/issues/51)
 
-### Version v1.5.4
+- FoBis.py -h command [\#50](https://github.com/szaghi/FoBiS/issues/50)
 
-Stable release. Fully backward compatible.
+## [v1.6.2](https://github.com/szaghi/FoBiS/tree/v1.6.2) (2015-03-17)
 
-+ add `-ford` intrinsic rule;
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.6.1...v1.6.2)
 
-### Version v1.5.3
+**Closed issues:**
 
-Stable release. Fully backward compatible.
+- Makefile export [\#49](https://github.com/szaghi/FoBiS/issues/49)
 
-+ modify `dependon` option: now it is no longer necessary to define `libs =...` or `ext_libs =...` that are automatically set by the `dependon` value;
+- OpenMP [\#48](https://github.com/szaghi/FoBiS/issues/48)
 
-### Version v1.5.2
+- Add gcov Parser [\#44](https://github.com/szaghi/FoBiS/issues/44)
 
-Stable release. Fully backward compatible.
+## [v1.6.1](https://github.com/szaghi/FoBiS/tree/v1.6.1) (2015-03-13)
 
-+ add verbose mode: more verbose than `quiet=False` selection;
-+ when `dependon` is used the `build_dir` and `mod_dir` of each dependency is automatically added to the main project, thus the user is not longer constricted to explicitly set them;
-+ add Izaak as contributor (sorry for delay...);
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.6.0...v1.6.1)
 
-### Version v1.5.1
+## [v1.6.0](https://github.com/szaghi/FoBiS/tree/v1.6.0) (2015-03-12)
 
-Stable release. Fully backward compatible.
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.5.9...v1.6.0)
 
-+ make `dependon` option a list accepting any number of dependencies.
-+ fix bugs on intrinsic modules usage;
-+ modify missing dependencies handling: only print a warning, but the building tries to go on...
+## [v1.5.9](https://github.com/szaghi/FoBiS/tree/v1.5.9) (2015-03-10)
 
-### Version v1.5.0
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.5.8...v1.5.9)
 
-Stable release. Fully backward compatible.
+**Closed issues:**
 
-+ add interdependency fobos projects via `dependon` option.
+- Problmen with utf-8 [\#47](https://github.com/szaghi/FoBiS/issues/47)
 
-### Version v1.4.3
+- target/file specific cflags heritage [\#46](https://github.com/szaghi/FoBiS/issues/46)
 
-Stable release. Fully backward compatible.
+- heritage flags switch causes FoBiS.py to fail if output directories missing [\#45](https://github.com/szaghi/FoBiS/issues/45)
 
-+ add volatile external libraries with md5sum check triggering re-building also for library linked by means of -L -l switches;
+## [v1.5.8](https://github.com/szaghi/FoBiS/tree/v1.5.8) (2015-03-10)
 
-### Version v1.4.2
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.5.7...v1.5.8)
 
-Stable release. Fully backward compatible.
+**Closed issues:**
 
-+ correct a bug on utils.syswork function when used with Python 3.x version;
+- FoBiS.py build: error: argument -lflags: expected one argument [\#43](https://github.com/szaghi/FoBiS/issues/43)
 
-### Version v1.4.0
+- pypandoc [\#42](https://github.com/szaghi/FoBiS/issues/42)
 
-Stable release. Fully backward compatible.
+## [v1.5.7](https://github.com/szaghi/FoBiS/tree/v1.5.7) (2015-03-02)
 
-+ add volatile external libraries with md5sum check triggering re-building;
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.5.6...v1.5.7)
 
-### Version v1.3.3
+## [v1.5.6](https://github.com/szaghi/FoBiS/tree/v1.5.6) (2015-02-27)
 
-Stable release. Fully backward compatible.
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.5.5...v1.5.6)
 
-+ add cflags heritage to the cleaner;
+**Closed issues:**
 
-### Version v1.3.2
+- FoBiS tries to compile emacs backups [\#41](https://github.com/szaghi/FoBiS/issues/41)
 
-Stable release. Fully backward compatible.
+- FoBiS.py no longer working after upgrade! [\#38](https://github.com/szaghi/FoBiS/issues/38)
 
-+ sanitize builder and cleaner directories and files;
-+ fix bugs into cleaner;
-+ add test for cleaning;
-+ add test for build bad sources;
+- integrate with ford [\#31](https://github.com/szaghi/FoBiS/issues/31)
 
-### Version v1.3.1
+## [v1.5.5](https://github.com/szaghi/FoBiS/tree/v1.5.5) (2015-02-27)
 
-Stable release. Fully backward compatible.
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.5.4...v1.5.5)
 
-+ minor bugs corrections;
+**Closed issues:**
 
-### Version v1.3.0
+- program and module in the same file get compiled but not linked [\#40](https://github.com/szaghi/FoBiS/issues/40)
 
-Stable release. Fully backward compatible.
+## [v1.5.4](https://github.com/szaghi/FoBiS/tree/v1.5.4) (2015-02-26)
 
-+ minor bugs corrections;
-+ correct PyPi install dependencies.
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.5.3...v1.5.4)
 
-### Version v1.2.9
+## [v1.5.3](https://github.com/szaghi/FoBiS/tree/v1.5.3) (2015-02-25)
 
-Stable release. Fully backward compatible.
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.5.2...v1.5.3)
 
-+ Bug fix: the building of a library link only the target compiled object; now it is fixed linking all the compiled objects built as a dependency or as non-module procedures files; obviously, eventual programs compiled are purged out and not included into the library; consequently it is a best practice to clean the project before building a library;
-+ Add cflags heritage: it is now possible to save the cflags for checking if the future (re-)buildings use different flags and, in case, force (re-)compiling all.
+**Implemented enhancements:**
 
-### Version v1.2.8
+- Feature request: better/more verbose output [\#39](https://github.com/szaghi/FoBiS/issues/39)
 
-Stable release. Fully backward compatible.
+**Closed issues:**
 
-+ add case insensitive switch for fobos file: `FoBiS.py --fobos_case_insensitive` makes fobos contents case insensitive, default: false, case sensitive;
-+ add support for Python 3.4.x versions.
+- Interdependencies among different projects [\#35](https://github.com/szaghi/FoBiS/issues/35)
 
-### Version v1.2.7
+## [v1.5.2](https://github.com/szaghi/FoBiS/tree/v1.5.2) (2015-02-24)
 
-Add external library support. Fully backward compatible. Now the following external pre-compiled libraries linking methods are supported:
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.5.1...v1.5.2)
 
-+ direct linking with full path (already supported by previous release) via `libs` option;
-+ relative linking with extending linker paths (new in this release) via `lib_dir` and `ext_libs` options; each directory of the list of `lib_dir` is passed to the linker with the prefix `-L` thus the linker search into it; each libraries of the list `ext_libs` is passed to the linker wit prefix `-l` thus linker will search into its own path for the library `libmylibrary.[a|so]` where `mylibrary` is the current element of the `ext_libs` list.
+**Closed issues:**
 
-### Version v1.2.6
+- Problems with intrinsic modules [\#37](https://github.com/szaghi/FoBiS/issues/37)
 
-Code completely refactored: add pybuilder script in preparation to publish on PyPi. Fully backward compatible. Installation instructions changed!
+## [v1.5.1](https://github.com/szaghi/FoBiS/tree/v1.5.1) (2015-02-19)
 
-### Version v1.2.5
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.5.0...v1.5.1)
 
-Add support for building projects relying on previously pre-compiled modules (`.mod`). Fully backward compatible.
+## [v1.5.0](https://github.com/szaghi/FoBiS/tree/v1.5.0) (2015-02-18)
 
-### Version v1.2.4
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.4.3...v1.5.0)
 
-Integrate with [PreForM.py](https://github.com/szaghi/PreForM) pre-processor. Fully backward compatible.
+## [v1.4.3](https://github.com/szaghi/FoBiS/tree/v1.4.3) (2015-02-18)
 
-### Version v1.1.4
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.4.2...v1.4.3)
 
-Add support for both Python 2.7+ and Python 3.x. Fully backward compatible.
+## [v1.4.2](https://github.com/szaghi/FoBiS/tree/v1.4.2) (2015-02-18)
 
-### Version v1.1.3
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.4.1...v1.4.2)
 
-Implement GNU Make makefile generation. Fully backward compatible.
+## [v1.4.1](https://github.com/szaghi/FoBiS/tree/v1.4.1) (2015-02-18)
 
-### Version v1.0.3
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.4.0...v1.4.1)
 
-First stable release.
+## [v1.4.0](https://github.com/szaghi/FoBiS/tree/v1.4.0) (2015-02-17)
+
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.3.2...v1.4.0)
+
+**Closed issues:**
+
+- Cleaning issue [\#36](https://github.com/szaghi/FoBiS/issues/36)
+
+- Another Python3 Issue [\#34](https://github.com/szaghi/FoBiS/issues/34)
+
+## [v1.3.2](https://github.com/szaghi/FoBiS/tree/v1.3.2) (2015-02-16)
+
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.3.1...v1.3.2)
+
+## [v1.3.1](https://github.com/szaghi/FoBiS/tree/v1.3.1) (2015-02-12)
+
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.3.0...v1.3.1)
+
+**Closed issues:**
+
+- pip install with Python3 [\#30](https://github.com/szaghi/FoBiS/issues/30)
+
+## [v1.3.0](https://github.com/szaghi/FoBiS/tree/v1.3.0) (2015-02-11)
+
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.2.9...v1.3.0)
+
+**Closed issues:**
+
+- Refactor CLI [\#29](https://github.com/szaghi/FoBiS/issues/29)
+
+- Idea: Recompile if -cflags have changed [\#28](https://github.com/szaghi/FoBiS/issues/28)
+
+- Building libraries with multiple source files [\#27](https://github.com/szaghi/FoBiS/issues/27)
+
+## [v1.2.9](https://github.com/szaghi/FoBiS/tree/v1.2.9) (2015-02-10)
+
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.2.8...v1.2.9)
+
+**Closed issues:**
+
+- Python 3 issue [\#25](https://github.com/szaghi/FoBiS/issues/25)
+
+## [v1.2.8](https://github.com/szaghi/FoBiS/tree/v1.2.8) (2015-02-09)
+
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.2.7...v1.2.8)
+
+**Closed issues:**
+
+- Library search path [\#26](https://github.com/szaghi/FoBiS/issues/26)
+
+- Make fobos case sensitive/insensitive selectable [\#16](https://github.com/szaghi/FoBiS/issues/16)
+
+## [v1.2.7](https://github.com/szaghi/FoBiS/tree/v1.2.7) (2015-02-09)
+
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.2.6...v1.2.7)
+
+**Closed issues:**
+
+- fobos local variables [\#20](https://github.com/szaghi/FoBiS/issues/20)
+
+- Code Refactoring [\#17](https://github.com/szaghi/FoBiS/issues/17)
+
+## [v1.2.6](https://github.com/szaghi/FoBiS/tree/v1.2.6) (2015-02-06)
+
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.2.5...v1.2.6)
+
+**Closed issues:**
+
+- Using previously compiled modules [\#21](https://github.com/szaghi/FoBiS/issues/21)
+
+## [v1.2.5](https://github.com/szaghi/FoBiS/tree/v1.2.5) (2015-02-04)
+
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.2.4...v1.2.5)
+
+**Implemented enhancements:**
+
+- Add "rules" to fobos for performing "minor" tasks, e.g. create documentation, create project archive, etc... [\#8](https://github.com/szaghi/FoBiS/issues/8)
+
+**Closed issues:**
+
+- Define file extension to be preprocessed [\#24](https://github.com/szaghi/FoBiS/issues/24)
+
+- Non-module source files [\#22](https://github.com/szaghi/FoBiS/issues/22)
+
+- Multiprocessing FoBiS.py abort issue [\#19](https://github.com/szaghi/FoBiS/issues/19)
+
+- Documentation improvement [\#18](https://github.com/szaghi/FoBiS/issues/18)
+
+- Meaning of dexe [\#15](https://github.com/szaghi/FoBiS/issues/15)
+
+- Documentation of mod\_dir [\#14](https://github.com/szaghi/FoBiS/issues/14)
+
+- Standard file format for fobis config files [\#13](https://github.com/szaghi/FoBiS/issues/13)
+
+- Need -c flag when compiling [\#10](https://github.com/szaghi/FoBiS/issues/10)
+
+## [v1.2.4](https://github.com/szaghi/FoBiS/tree/v1.2.4) (2014-07-30)
+
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.1.4...v1.2.4)
+
+**Implemented enhancements:**
+
+- Pythonic preprocessor [\#9](https://github.com/szaghi/FoBiS/issues/9)
+
+## [v1.1.4](https://github.com/szaghi/FoBiS/tree/v1.1.4) (2014-07-24)
+
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.1.3...v1.1.4)
+
+## [v1.1.3](https://github.com/szaghi/FoBiS/tree/v1.1.3) (2014-07-23)
+
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.0.3...v1.1.3)
+
+**Closed issues:**
+
+- A release [\#11](https://github.com/szaghi/FoBiS/issues/11)
+
+## [v1.0.3](https://github.com/szaghi/FoBiS/tree/v1.0.3) (2014-07-22)
+
+**Implemented enhancements:**
+
+- Indicate clearly that building was successful [\#2](https://github.com/szaghi/FoBiS/issues/2)
+
+- Avoid Recursion [\#1](https://github.com/szaghi/FoBiS/issues/1)
+
+**Fixed bugs:**
+
+- Build seems to ignore compiler error [\#3](https://github.com/szaghi/FoBiS/issues/3)
+
+**Closed issues:**
+
+- Modes error [\#7](https://github.com/szaghi/FoBiS/issues/7)
+
+- Modes [\#6](https://github.com/szaghi/FoBiS/issues/6)
+
+- preprocessor flags in config files [\#5](https://github.com/szaghi/FoBiS/issues/5)
+
+- output settings ignored [\#4](https://github.com/szaghi/FoBiS/issues/4)
+
+**Merged pull requests:**
+
+- Corrected some grammatical errors. [\#12](https://github.com/szaghi/FoBiS/pull/12) ([Tobychev](https://github.com/Tobychev))
+
+
+
+\* *This Change Log was automatically generated by [github_changelog_generator](https://github.com/skywinder/Github-Changelog-Generator)*
