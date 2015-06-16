@@ -2,13 +2,31 @@
 
 ## [Unreleased](https://github.com/szaghi/FoBiS/tree/HEAD)
 
-[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.7.0...HEAD)
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.7.3...HEAD)
+
+**Closed issues:**
+
+- feature request: line numbers in gcov report for uncovered functions [\#66](https://github.com/szaghi/FoBiS/issues/66)
+
+## [v1.7.3](https://github.com/szaghi/FoBiS/tree/v1.7.3) (2015-06-16)
+
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.7.2...v1.7.3)
 
 **Closed issues:**
 
 - Functions/routines outside module are ignored in the makefile =\> missing reference error [\#64](https://github.com/szaghi/FoBiS/issues/64)
 
+## [v1.7.2](https://github.com/szaghi/FoBiS/tree/v1.7.2) (2015-06-16)
+
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.7.1...v1.7.2)
+
+**Closed issues:**
+
 - Circular dependencies when two modules are present in the same file [\#63](https://github.com/szaghi/FoBiS/issues/63)
+
+## [v1.7.1](https://github.com/szaghi/FoBiS/tree/v1.7.1) (2015-06-15)
+
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.7.0...v1.7.1)
 
 ## [v1.7.0](https://github.com/szaghi/FoBiS/tree/v1.7.0) (2015-06-15)
 
