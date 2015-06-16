@@ -2,9 +2,33 @@
 
 ## [Unreleased](https://github.com/szaghi/FoBiS/tree/HEAD)
 
-[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.6.8...HEAD)
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.7.0...HEAD)
 
 **Closed issues:**
+
+- Functions/routines outside module are ignored in the makefile =\> missing reference error [\#64](https://github.com/szaghi/FoBiS/issues/64)
+
+- Circular dependencies when two modules are present in the same file [\#63](https://github.com/szaghi/FoBiS/issues/63)
+
+## [v1.7.0](https://github.com/szaghi/FoBiS/tree/v1.7.0) (2015-06-15)
+
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.6.9...v1.7.0)
+
+**Closed issues:**
+
+- ignore errors when parsing non-essential source files  [\#62](https://github.com/szaghi/FoBiS/issues/62)
+
+- problem using `-cflags …` and `-mklib` [\#59](https://github.com/szaghi/FoBiS/issues/59)
+
+## [v1.6.9](https://github.com/szaghi/FoBiS/tree/v1.6.9) (2015-06-15)
+
+[Full Changelog](https://github.com/szaghi/FoBiS/compare/v1.6.8...v1.6.9)
+
+**Closed issues:**
+
+- is the coverage report feature still functional? [\#65](https://github.com/szaghi/FoBiS/issues/65)
+
+- unnecessary re-compilation [\#61](https://github.com/szaghi/FoBiS/issues/61)
 
 - -coverage flag and optimization [\#60](https://github.com/szaghi/FoBiS/issues/60)
 
