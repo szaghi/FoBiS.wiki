@@ -24,11 +24,12 @@
     - [[Linking external libraries]]
     - [[Build a library]]
     - [[Fancy-options]]
-    - Uncommon usage
+    - [[Uncommon usage]]
       * [[Autorebuild-when-compiling-flags-change]]
       * [[Autorebuild-when-external-linked-libraries-change]]
       * [[Autorebuild-with-interdependent-projects]]
       * [[Pre-processing with PreForM.py|PreForM]]
+      * [[Micro introspecive unittest by doctests|doctests]]
   + [[fobos: the FoBiS.py makefile|fobos]]
     - [[fobos-single-building-mode]]
     - [[fobos-many-building-modes]]

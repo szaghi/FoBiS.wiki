@@ -22,6 +22,7 @@ Here the main features are listed whereas for a complete list read all the docum
     * [X] automatic (re-)building when compiling flags change with respect the previous building;
     * [X] automatic (re-)building when linked library change;
     * [X] automatic building of projects upon which the actual project depends;
+* [X] advanced automatic micro-atomic introspective unittest support by means of *doctests*;
 * [X] generation of GNU Make makefile with rules fully supporting dependency-hierarchy for _make-irreducible users_;
 * [X] easy-extensible;
 * [X] well integrate with a flexible pythonic pre-processor, [PreForM.py](https://github.com/szaghi/PreForM).
