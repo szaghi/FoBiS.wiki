@@ -24,7 +24,7 @@
     - [[Linking external libraries]]
     - [[Build a library]]
     - [[Fancy-options]]
-    - [[Uncommon usage]]
+    - [[Uncommon Usage]]
       * [[Autorebuild-when-compiling-flags-change]]
       * [[Autorebuild-when-external-linked-libraries-change]]
       * [[Autorebuild-with-interdependent-projects]]

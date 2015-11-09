@@ -76,11 +76,24 @@ The syntax is the following:
 !$```
 !=> #expected_result  <<<
 ```
-where the `$` character can be replaced with any characters you prefer (trick: use the one to adopt for FORD documentation generation). The body of the test must be enclosed into a pair `!$\`\`\`fortran`- `!$\`\`\`` while the expected result must follow the test body and must be enclosed into `!=>`-`<<<` pair.
+where the `$` character can be replaced with any characters you prefer (trick: use the one adopted for FORD documentation generation). The body of the test must be enclosed into a pair
+###### doctest start
+```
+!$```fortran
+```
+###### doctest end
+```
+!$```
+```
+while the expected result must follow the test body and must be enclosed into the pair
+###### doctest result
+```
+!=> #expected_result  <<<
+```
 
 The body of the doctest can contain any valid Fortran codes, including definition of variables, use statements, definition of types, etc... For example the following are all valid doctests
 
-```
+```fortran
 module less_simple
   function add(a, b) result(c)
   !< Add two integers.
