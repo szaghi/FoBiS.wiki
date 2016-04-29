@@ -10,7 +10,7 @@ Let us assume to add some sources into our tree, but we do not want to build the
         └── nested-2
             └── second_dep.inc
 ```
-We want to exclude `foo.f90` and `bar.f`. We can just use the `-exclude` option
+We want to exclude `foo.f90` and `bar.f`. We can just use the `--exclude` option
 ```bash
 FoBiS.py build --exclude foo.f90 bar.f
 ```
