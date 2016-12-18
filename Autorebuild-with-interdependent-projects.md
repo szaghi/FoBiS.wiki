@@ -11,7 +11,7 @@ This feature relies on the concept of `interdependent` projects. Let us assume w
 
 To correctly build the program project we must ensure that the libraries are update themselves. It is useful that when we build the program project the eventually necessity of the library (re-)building is automatically accomplished. This can be done setting a `dependon` option when building the program project
 ```bash
-FoBiS.py build -target program.f90 -dependon ' ./path_to_library_1/fobos_lib:static((direct)) ./path_to_library_2/fobos_lib:static((INdirecT)) ./path_to_library_3/fobos_lib' -o prog ...
+FoBiS.py build --target program.f90 -dependon ' ./path_to_library_1/fobos_lib:static((direct)) ./path_to_library_2/fobos_lib:static((INdirecT)) ./path_to_library_3/fobos_lib' -o prog ...
 ```
 The `dependon` option value has a simple syntax: it contains a list of dependencies definition that must contain the **relative** path to the fobos file of the dependency project and optionally the mode (*static* in the example) to be used (separated by `:` symbol) and the linking mechanism (*direct* or *indirect*). For the syntax of `dependon` the following rules are applied:
 
