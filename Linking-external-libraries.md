@@ -18,7 +18,7 @@ FoBiS.py build -ext_libs foo --lib_dir /strange_path_to/my_libraries/
 ### Note on the linking libraries that include Fortran modules
 When the external libraries contain one or more Fortran modules the module files `.mod` must be passed to the compiler during the compile phase. To this aim the directories where the module files are contained must be added to the included directories list by
 ```bash
-FoBiS.py build --inlcude  /stange_path_to/my_libraries/mod/
+FoBiS.py build --include  /stange_path_to/my_libraries/mod/
 ```
 
 ### Note on the fobos options and examples
