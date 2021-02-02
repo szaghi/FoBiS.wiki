@@ -16,6 +16,7 @@ You can place a doctest anywhere into your sources. FoBiS creates a hierarchy of
 
 ```fortran
 module simple
+contains
   function add(a, b) result(c)
   !< Add two integers.
   integer, intent(IN) :: a
@@ -30,7 +31,7 @@ module simple
   integer, intent(IN) :: b
   integer             :: c
   c = a - b
-  endfunction add
+  endfunction sub
 endmodule simple
 ```
 
@@ -38,6 +39,7 @@ It could be helpful to test *atomically* this kind of module procedures without 
 
 ```fortran
 module simple
+contains
   function add(a, b) result(c)
   !< Add two integers.
   !<```fortran
@@ -61,7 +63,7 @@ module simple
   integer, intent(IN) :: b
   integer             :: c
   c = a - b
-  endfunction add
+  endfunction sub
 endmodule simple
 ```
 
@@ -95,6 +97,7 @@ The body of the doctest can contain any valid Fortran codes, including definitio
 
 ```fortran
 module less_simple
+contains
   function add(a, b) result(c)
   !< Add two integers.
   !<```fortran
@@ -126,7 +129,7 @@ module less_simple
   integer, intent(IN) :: b
   integer             :: c
   c = a - b
-  endfunction add
+  endfunction sub
 
   subroutine multiply(a, b, c)
   !< Multiply two integers.
@@ -157,6 +160,7 @@ It is natural to place doctests inside the documentation of each procedure, but 
 
 ```fortran
 module simple
+contains
   !< Simple module.
   !<### Regression tests and usage example
   !<##### Add
@@ -184,7 +188,7 @@ module simple
   integer, intent(IN) :: b
   integer             :: c
   c = a - b
-  endfunction add
+  endfunction sub
 endmodule simple
 ```
 
